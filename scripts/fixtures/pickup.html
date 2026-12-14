@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>取書預約</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #172c2a;
+      background: #fff;
+      font: 1rem/1.65 "PingFang TC", "Noto Sans TC", sans-serif;
+    }
+    main { max-width: 38rem; margin: 8vh auto; padding: 0 1.25rem; }
+    h1 { font-size: 1.75rem; line-height: 1.3; margin: 0 0 1.5rem; }
+    h2 { font-size: 1.15rem; margin: 1.25rem 0 0; }
+    p { margin: .4rem 0 1.25rem; }
+    button {
+      border: 2px solid #13554d;
+      border-radius: .25rem;
+      background: #13554d;
+      color: #fff;
+      font: inherit;
+      padding: .45rem 1rem;
+      cursor: pointer;
+    }
+    button:focus-visible { outline: 3px solid #222; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>取書預約</h1>
+    <p>你預約的《島嶼植物誌》（增訂版）已送達河岸分館。</p>
+    <button type="button" aria-expanded="false" aria-controls="pickup">查看取書時段</button>
+    <section id="pickup" aria-labelledby="place" hidden>
+      <h2 id="place">河岸分館一樓服務臺</h2>
+      <p>週二至週六，上午十時至下午六時。</p>
+    </section>
+  </main>
+  <script>
+    const button = document.querySelector('button');
+    const pickup = document.querySelector('#pickup');
+    button.addEventListener('click', () => {
+      pickup.hidden = !pickup.hidden;
+      button.setAttribute('aria-expanded', String(!pickup.hidden));
+      button.textContent = pickup.hidden ? '查看取書時段' : '收合取書時段';
+    });
+  </script>
+</body>
+</html>
