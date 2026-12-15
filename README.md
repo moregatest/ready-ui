@@ -149,6 +149,13 @@ ready-ui/
 
 ---
 
-## 來源與授權
+## 致謝與來源授權
 
-本技能的流程架構、範本、範例頁與瀏覽器驗收腳本皆依實際需求撰寫，並參考四個公開 UI 技能專案的設計思路。詳細的查閱版本、改寫範圍與著作權聲明（含 `unslop` 之 CC BY 4.0 署名與 `no-slop-ui` 之 MIT 授權原文）請見 [NOTICE.md](NOTICE.md)。
+`ready-ui` 的流程架構、範本、範例頁與瀏覽器驗收腳本皆依本地實務需求獨立撰寫與重組，但設計脈絡深受以下四個公開 UI 技能專案啟發，謹此致謝：
+
+- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**（Next Level Builder，MIT）— 啟發了「產品共用設計系統＋局部頁面例外」的整理思路（見 [templates/design-system.md](templates/design-system.md)）。
+- **[heydamir/unslop](https://github.com/heydamir/unslop)**（Damir Sokolovsky `@heydamir`，CC BY 4.0）— 啟發並改寫了「從產品素材找識別線索、讓內容決定視覺重心」的視覺原則，以及按語系選字體與標點斷行的中日韓排版觀念（見 [references/visual-design.md](references/visual-design.md)、[references/cjk-typography.md](references/cjk-typography.md)）。
+- **[LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui)**（Leo Stehlik，MIT）— 啟發了以任務比較為中心的操作前後驗證流程，以及 `PASS`／`REVISE`／`ESCALATE` 三選一審查判定機制（見 [workflows/review.md](workflows/review.md)、[templates/ui-review-report.md](templates/ui-review-report.md)）。
+- **[Microck/ui-unslop](https://github.com/Microck/ui-unslop)**（Microck）— 借鏡「每個視覺元素都必須證明自身價值」及「去 AI 味不等於套用極簡範本」的精簡哲學；因查閱版本未列授權檔，本專案僅吸收理念，未取用其文字、案例或程式碼（見 [references/anti-ai-patterns.md](references/anti-ai-patterns.md)）。
+
+詳細的查閱版本（commit）、改寫範圍與著作權聲明（含 `unslop` 之 CC BY 4.0 署名與 `no-slop-ui` 之 MIT 授權原文）請見 [NOTICE.md](NOTICE.md)。
